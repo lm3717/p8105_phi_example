@@ -18,3 +18,5 @@ litter_df = read.csv(here::here("data", "FAS_litters.csv"))
 ```
 
 in terminal: ln -s ~Desktop/data data
+
+IDK look on website
