@@ -1,0 +1,21 @@
+---
+title: "PHI Example"
+author: "Lina Marcinczyk"
+date: "2026-12-01"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+First go to .gitignore and add 
+data/
+
+## Analysis
+
+```{r}
+litter_df = read.csv("data/FAS_pups.csv")
+```
+
+
